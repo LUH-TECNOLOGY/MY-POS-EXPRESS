@@ -1,2 +1,3 @@
-# pos-express
-punto de venta caja registradora demo
+# MY POS EXPRESS
+SISTEMA PUNTO DE VENTA TIPO CAJA REGISTRADORA
+LUH TECNOLOGY
